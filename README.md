@@ -19,15 +19,19 @@ On Windows, the arena extends beyond the standard 16:9 view to fill 21:9 and 32:
 
 **Warrior Shrine · 32:9**
 
-![Kano and Sub-Zero beneath Goro, with the full row of statues visible](https://github.com/user-attachments/assets/2380e689-e26d-41cf-8029-a9b9790498aa)
+![Liu Kang faces Kano beneath Goro’s statue](https://github.com/user-attachments/assets/874ba31d-2634-465d-88e4-6053ed5d8d32)
 
 **The Pit · 21:9**
 
-![Kano lands a hit on Sub-Zero on the moonlit bridge](https://github.com/user-attachments/assets/5ede0eb4-6fb6-48a0-9b9f-4b8c3442e323)
+![Johnny Cage catches Sonya with an uppercut on the bridge](https://github.com/user-attachments/assets/9f3e34e3-4ba7-4e99-a796-5a7229785309)
 
-**Sonya vs. Sonya · 16:9**
+## Fatalities
 
-![Player one in green and player two in red at the Warrior Shrine](https://github.com/user-attachments/assets/be9c6f15-8463-44c9-8290-b1081ceb7b9a)
+| Raiden’s lightning · Courtyard | Liu Kang’s fireball · Courtyard |
+| --- | --- |
+| ![Raiden calls down lightning](https://github.com/user-attachments/assets/be95058d-2b5c-4111-bb9e-6eee2fbb24a9) | ![Liu Kang unleashes a fireball](https://github.com/user-attachments/assets/6aea7bf3-7070-41af-9407-0d9e01c07e66) |
+| **Reptile’s tongue strike · Courtyard** | **The monster · Goro’s Lair** |
+| ![Reptile strikes from across the courtyard](https://github.com/user-attachments/assets/9aa32592-df25-44b8-b755-2612c2c6bfc1) | ![The monster reaches for Sub-Zero](https://github.com/user-attachments/assets/88bb2225-c120-45aa-b5c1-fcdd9f1b6ad9) |
 
 ## Local VS with two gamepads
 
@@ -64,4 +68,4 @@ Press **Esc** to pause. On touchscreens, tap a portrait to preview a fighter and
 
 ## Development preview
 
-This private repository includes a play guide, screenshots, and a video preview. Game builds, source code, and ROMs are excluded.
+Find the Windows installer, Apple silicon DMG, iOS IPA, and both Android APKs under [Releases](https://github.com/VistaLargaGames/Mortal-Kombat-Platinum/releases). Choose the Lite APK for Retroid Pocket. The development IPA only works on devices listed in its provisioning profile.
