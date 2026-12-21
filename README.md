@@ -4,18 +4,18 @@
 
 **[Watch the gameplay video on YouTube · 1:42](https://youtu.be/r9ORMC9_KAY?si=A4GkqXIgqwWt8MSG)**
 
-Mortal Kombat Platinum is an unofficial fan project by Vista Larga Games for Windows, macOS, iOS, and Android. It pairs the combat of the original 1992 arcade game with HD fighters, rebuilt arenas, and two-player online matches.
+Mortal Kombat Platinum is an unofficial fan project by Vista Larga Games for Windows, macOS, Linux, iOS, and Android. It pairs the combat of the original 1992 arcade game with HD fighters, rebuilt arenas, and two-player online matches.
 
 ## Inside the game
 
-- Pick any of the seven original fighters or play as Reptile.
-- Climb the arcade ladder, take on a friend in local VS, or work on your timing against a practice dummy.
+- Pick any of the seven original fighters, Reptile, Goro, or Shang Tsung. Reptile no longer interrupts matches with hints.
+- Climb the arcade ladder, take on a friend in local VS, or choose Fight Practice or Fatality Practice. The finisher drill shows the commands and where to stand.
 - Try two finishers per fighter and stage fatalities at The Pit, Pit Bottom, the Warrior Shrine, and Goro’s Lair.
 - Take a break between matches with Test Your Might.
 
-## Widescreen and ultrawide on PC
+## Widescreen and ultrawide on desktop
 
-On Windows, the arena extends beyond the standard 16:9 view to fill 21:9 and 32:9 displays, including 49-inch 32:9 monitors. You see more of the scenery on both sides. Fighters keep their proportions, the health bars stay centered, and the fighting distance stays the same.
+On Windows, macOS, and Linux, the arena extends beyond the standard 16:9 view to fill 21:9 and 32:9 displays, including 49-inch 32:9 monitors. You see more of the scenery on both sides. Fighters keep their proportions, the health bars stay centered, and the fighting distance stays the same.
 
 **Warrior Shrine · 32:9**
 
@@ -48,7 +48,7 @@ Connect two gamepads and choose **VS**. The first controller takes Player 1 and 
 
 ## Play a friend online
 
-Use the same game version on both devices. Either player can host.
+Use the same game version on both devices. Select **Online VS → Random Battle** for matchmaking, or start a private match. Either player can host.
 
 1. The host selects **Online → Host Room** and shares the four-digit code with the other player.
 2. The second player selects **Online → Join Room** and enters the code.
@@ -68,4 +68,11 @@ Press **Esc** to pause. On touchscreens, tap a portrait to preview a fighter and
 
 ## Development preview
 
-Find the Windows installer, Apple silicon DMG, iOS IPA, and both Android APKs under [Releases](https://github.com/VistaLargaGames/Mortal-Kombat-Platinum/releases). Choose the Lite APK for Retroid Pocket. The development IPA only works on devices listed in its provisioning profile.
+Get the [latest release](https://github.com/VistaLargaGames/Mortal-Kombat-Platinum/releases/latest) for Windows, Apple silicon Macs, x86-64 Linux, iOS, or Android. Choose Windows Lite for a lower-end PC or Android Lite for a Retroid Pocket. The development IPA only works on devices listed in its provisioning profile.
+
+## Console betas
+
+- [Xbox Dev Mode](https://github.com/VistaLargaGames/Mortal-Kombat-Platinum/releases/tag/xbox-beta) includes the game data. Download the app and its Microsoft runtime dependency.
+- [PS4](https://github.com/VistaLargaGames/Mortal-Kombat-Platinum/releases/tag/ps4-beta) requires a separate arcade ROM. See the release for setup instructions.
+
+Both console betas are offline and need hardware testing.
